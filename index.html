@@ -665,7 +665,7 @@ html,body{overflow-x:clip}
         <span class="kicker">Conectado</span>
         <div class="rows">
           <div class="row"><span class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
-            <span><b>Seu celular</b><small>este aparelho</small></span><span class="meta"><span class="dot" style="display:inline-block"></span></span></div>
+            <span><b>Seu celular</b><small>pronto para criar</small></span><span class="meta"><span class="dot" style="display:inline-block"></span></span></div>
           <div class="row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
             <span><b>Seus downloads</b><small>imagem, PNG, SVG e HTML</small></span><span class="meta">arquivo seu</span></div>
           <a class="row" style="text-decoration:none" href="https://wa.me/5516920031718?text=Oi!%20Vi%20a%20Luxora%20Studio%20AI%20e%20quero%20saber%20como%20funciona." target="_blank" rel="noopener">
@@ -744,7 +744,7 @@ html,body{overflow-x:clip}
         <div class="insight-flex">
           <div>
             <span class="up">8 ferramentas</span>
-            <p>num painel só, sem trocar de programa e sem chave de API.</p>
+            <p>num painel só, sem trocar de programa e sem complicação.</p>
           </div>
           <div class="ring-score" aria-hidden="true">
             <svg width="92" height="92" viewBox="0 0 92 92">
@@ -933,7 +933,7 @@ html,body{overflow-x:clip}
       <button type="button" id="billYearly">Anual · 2 meses grátis</button>
     </div>
     <div class="plans" id="planGrid"></div>
-    <p class="plans-note">Pix avulso, sem renovação automática — o QR Code aparece ao assinar e o plano libera ao confirmar. Dúvida ou o Pix falhou? <a href="https://wa.me/5516920031718?text=Oi!%20Tentei%20assinar%20um%20plano%20da%20Luxora%20e%20o%20Pix%20falhou.%20Pode%20me%20ajudar?" target="_blank" rel="noopener">WhatsApp (16) 92003-1718</a>.</p>
+    <p class="plans-note">Pix avulso, sem renovação automática. Dúvida ou o Pix falhou? <a href="https://wa.me/5516920031718?text=Oi!%20Tentei%20assinar%20um%20plano%20da%20Luxora%20e%20o%20Pix%20falhou.%20Pode%20me%20ajudar?" target="_blank" rel="noopener">WhatsApp (16) 92003-1718</a>.</p>
     <p class="plans-note plans-credits">Créditos avulsos: <span><b>50 · R$ 19,90</b></span><span><b>150 · R$ 49,90</b></span><span><b>400 · R$ 99,90</b></span></p>
   </section>
 
@@ -967,7 +967,6 @@ html,body{overflow-x:clip}
       <div class="col">
         <span class="kicker">Luxora Studio AI</span>
         <span>Foto, vídeo, marca, post e site<br>a partir de uma descrição.</span>
-        <span>A conta e o plano liberado ficam<br>neste aparelho; o Pix é gerado<br>pelo servidor de pagamento.</span>
       </div>
       <div class="col">
         <span class="kicker">Nesta página</span>
@@ -1051,7 +1050,7 @@ html,body{overflow-x:clip}
         <p class="auth-switch">Ainda não tem conta? <button type="button" data-goto="create">Criar conta grátis</button></p>
       </form>
 
-      <p class="auth-note">Sua conta fica salva <b>neste aparelho</b>. Ao assinar um plano, o QR Code Pix é gerado pelo servidor usando o e-mail da conta. Não use uma senha importante aqui. Dúvidas: <a href="https://wa.me/5516920031718?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20conta%20da%20Luxora." target="_blank" rel="noopener">WhatsApp (16) 92003-1718</a>.</p>
+      <p class="auth-note">Dúvidas? <a href="https://wa.me/5516920031718?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20conta%20da%20Luxora." target="_blank" rel="noopener">WhatsApp (16) 92003-1718</a>.</p>
     </div>
 
     <div id="accountView" class="account-view" hidden>
@@ -1062,7 +1061,7 @@ html,body{overflow-x:clip}
         <span id="accountBalanceLabel">Seus testes grátis<br>cada geração usa 1 teste</span>
         <b><span id="accountCredits">0/2</span> <small id="accountCreditsUnit" style="font-size:.95rem;color:var(--muted)">testes usados</small></b>
       </div>
-      <p class="auth-note" id="accountNote" style="margin-top:10px">A conta, os testes e o plano liberado ficam neste aparelho. O Pix do plano é gerado pelo servidor ao assinar.</p>
+      <p class="auth-note" id="accountNote" style="margin-top:10px">Cada geração usa 1 teste. Ao acabar, escolha seu plano.</p>
       <div class="account-actions">
         <button type="button" class="btn primary" id="accountDemoBtn">Começar a criar</button>
         <button type="button" class="btn" id="logoutBtn">Sair da conta</button>
@@ -1080,17 +1079,17 @@ html,body{overflow-x:clip}
 
     <div id="pixLoading">
       <div class="pix-spinner" aria-hidden="true"></div>
-      <p class="pix-success-detail" role="status">Gerando seu QR Code Pix…<br>Conectando ao servidor de pagamento.</p>
+      <p class="pix-success-detail" role="status">Gerando seu Pix…<br>Só um instante.</p>
     </div>
 
     <div id="pixPay" hidden>
       <div class="pix-qr" id="pixQrWrap">
-        <span class="qr-card"><img id="pixQrImg" alt="QR Code Pix para pagar o plano"></span>
+        <span class="qr-card"><img id="pixQrImg" alt="Código Pix para pagar o plano"></span>
       </div>
       <div class="pix-amount" id="pixAmount"></div>
       <ol class="pix-steps">
         <li>Abra o <b>app do seu banco</b> e escolha pagar com Pix.</li>
-        <li><b>Escaneie o QR Code</b> acima ou cole o código abaixo.</li>
+        <li><b>Escaneie o código</b> acima ou cole o código abaixo.</li>
         <li>Confira o valor e confirme. <b>Não pague duas vezes</b> se já pagou.</li>
       </ol>
       <p class="pix-status" role="status"><span class="dot" aria-hidden="true"></span><span id="pixStatusText">Aguardando pagamento… verificamos automaticamente a cada poucos segundos.</span></p>
@@ -1450,12 +1449,12 @@ function openAccount(){
     $("#accountBalanceLabel").innerHTML="Seu plano<br>Pix avulso, sem renovação automática";
     $("#accountCredits").textContent=plan.name;
     $("#accountCreditsUnit").textContent="ativo até "+fmtDate(plan.expiresAt);
-    $("#accountNote").textContent="Plano "+plan.name+" ("+(plan.periodo==="anual"?"anual":"mensal")+") ativo até "+fmtDate(plan.expiresAt)+", registrado nesta conta neste aparelho. O Pix é pagamento avulso e não renova sozinho: ao vencer, pague de novo se quiser continuar.";
+    $("#accountNote").textContent="Plano "+plan.name+" ("+(plan.periodo==="anual"?"anual":"mensal")+") ativo até "+fmtDate(plan.expiresAt)+". Pix avulso, sem renovação automática.";
   }else{
     $("#accountBalanceLabel").innerHTML="Seus testes grátis<br>cada geração usa 1 teste";
     $("#accountCredits").textContent=testsUsedOf(currentUser)+"/2";
     $("#accountCreditsUnit").textContent="testes usados";
-    $("#accountNote").textContent="A conta, os testes e o plano liberado ficam neste aparelho. O Pix do plano é gerado pelo servidor ao assinar.";
+    $("#accountNote").textContent="Cada geração usa 1 teste. Ao acabar, escolha seu plano.";
   }
   setAuthView("account");
   var dlg=$("#authDialog");
@@ -1515,12 +1514,12 @@ $("#createForm").addEventListener("submit",function(ev){
   if(!validEmail(email)){authError("Confira o e-mail — ele precisa estar no formato voce@exemplo.com.");$("#createEmail").focus();return}
   if(pw.length<6){authError("A senha precisa ter pelo menos 6 caracteres.");$("#createPassword").focus();return}
   if(findUser(email)){
-    authError("Já existe uma conta com esse e-mail neste aparelho. Toque em “Já tenho conta” para entrar.");
+    authError("Já existe uma conta com esse e-mail. Toque em “Já tenho conta” para entrar.");
     $("#loginEmail").value=email;
     return;
   }
   hashPwStrong(email,pw).then(function(hashed){
-    if(findUser(email)){authError("Já existe uma conta com esse e-mail neste aparelho. Toque em “Já tenho conta” para entrar.");return}
+    if(findUser(email)){authError("Já existe uma conta com esse e-mail. Toque em “Já tenho conta” para entrar.");return}
     var user={name:name,email:email,pw:hashed,testsUsed:0,createdAt:new Date().toISOString()};
     saveUser(user);
     $("#createPassword").value="";
@@ -1533,7 +1532,7 @@ $("#loginForm").addEventListener("submit",function(ev){
   var pw=$("#loginPassword").value;
   if(!validEmail(email)){authError("Confira o e-mail — ele precisa estar no formato voce@exemplo.com.");$("#loginEmail").focus();return}
   var user=findUser(email);
-  if(!user){authError("Não encontramos conta com esse e-mail neste aparelho. Crie sua conta grátis para começar.");return}
+  if(!user){authError("Não encontramos conta com esse e-mail. Crie sua conta grátis para começar.");return}
   verifyPw(user,pw).then(function(ok){
     if(!ok){authError("Senha incorreta. Confira e tente de novo.");$("#loginPassword").focus();return}
     $("#loginPassword").value="";
@@ -1610,13 +1609,13 @@ $("#closingCta").addEventListener("click",function(ev){
 /* ---------- ferramentas (dados) ---------- */
 var TOOLS=[
  {name:"Estúdio de imagens",gets:"foto pronta para postar ou imprimir",cost:"1 teste",
-  what:"Você descreve a cena e recebe a imagem gerada, em seis estilos — de foto de produto a cena de cinema. Sem chave de API para você: descreva e gere direto na plataforma.",
+  what:"Você descreve a cena e recebe a imagem gerada, em seis estilos — de foto de produto a cena de cinema. Descreva e gere direto na plataforma.",
   list:["Formatos 1:1, 16:9, 9:16 e 4:5","Sem marca d'água, pronta para baixar","Não saiu como pediu? Refaça grátis"]},
  {name:"Estúdio de vídeos",gets:"roteiro de câmera pronto para gerar",cost:"1 teste",
   what:"Aqui você monta o prompt cinematográfico completo — cena, movimento de câmera, duração e formato — e o botão copia e abre o Google Flow, onde o vídeo é gerado.",
   list:["Movimentos: dolly-in, órbita, drone, tracking","Durações de 5 a 15 segundos","Botão que copia e abre o Flow"]},
  {name:"Criador de logotipos",gets:"marca em SVG e PNG, editável",cost:"1 teste",
-  what:"Nome, segmento e estilo entram; saem seis variações de marca desenhadas em vetor no navegador. Baixe em SVG para a gráfica ou PNG para o Instagram.",
+  what:"Nome, segmento e estilo entram; saem seis variações de marca prontas para baixar. Baixe em SVG para a gráfica ou PNG para o Instagram.",
   list:["Símbolos: órbita, prisma, folha, coroa e mais","Cores suas, não do modelo","Arquivo vetorial de verdade"]},
  {name:"Criador de anúncios",gets:"post, story e banner em PNG",cost:"1 teste",
   what:"Um editor simples e honesto: chamada, texto de apoio, preço e botão. Tudo que você muda aparece na prévia na hora e sai igualzinho no PNG exportado.",
@@ -1626,7 +1625,7 @@ var TOOLS=[
   list:["Veja em computador, tablet e celular","Catálogo, WhatsApp e agendamento","Baixe a página em HTML"]},
  {name:"Assistente de texto",gets:"campanha, legenda e roteiro escritos",cost:"1 teste",
   what:"Para quando falta a frase, não a foto: ideias de campanha, legenda de post, roteiro de vídeo curto e texto de anúncio, a partir do contexto do seu negócio.",
-  list:["Resposta estruturada, pronta para usar","Tom ajustável ao seu público","Gerado na hora, no seu navegador"]},
+  list:["Resposta estruturada, pronta para usar","Tom ajustável ao seu público","Gerado na hora"]},
  {name:"Identidade visual",gets:"paleta, fontes e tom de voz da marca",cost:"1 teste",
   what:"O kit que amarra tudo: cores com código, combinação de fontes e o jeito de falar da marca — para o post, o site e a fachada parecerem da mesma empresa.",
   list:["Paleta com códigos de cor","Par de fontes indicado","Guia curto de tom de voz"]},
@@ -2876,7 +2875,7 @@ function startCheckout(planId){
   },25000).then(function(r){
     return r.json().catch(function(){return{}}).then(function(data){
       if(!r.ok)throw new Error((data&&(data.erro||data.error||data.mensagem||data.message))||
-        "O servidor de pagamento respondeu com erro ("+r.status+").");
+        "algo falhou ("+r.status+").");
       return data;
     });
   }).then(function(data){
@@ -2895,7 +2894,7 @@ function startCheckout(planId){
       activatePlan(pending);return;
     }
     if(!pending.pagamento_id||(!pending.copia_e_cola&&!pending.qr_base64)){
-      showPixError("O servidor não devolveu o QR Code Pix desta vez. Nenhuma cobrança foi gerada aqui — tente de novo em instantes ou chame no WhatsApp (16) 92003-1718, que a gente resolve por lá.");
+      showPixError("Não consegui gerar o Pix desta vez. Nenhuma cobrança foi gerada — tente de novo em instantes ou chame no WhatsApp (16) 92003-1718, que a gente resolve por lá.");
       return;
     }
     currentUser.pendingPix=pending;
@@ -2906,11 +2905,11 @@ function startCheckout(planId){
     pixCreating=false;
     var msg;
     if(err&&err.name==="AbortError")
-      msg="O servidor de pagamento demorou para responder e o QR Code não chegou. Confira sua internet e tente de novo — se preferir, chame no WhatsApp (16) 92003-1718.";
+      msg="A geração do Pix demorou demais. Confira sua internet e tente de novo — se preferir, chame no WhatsApp (16) 92003-1718.";
     else if(err&&err.message&&!/failed to fetch|networkerror|load failed/i.test(err.message))
       msg="Não consegui gerar o Pix: "+err.message+" Tente de novo ou chame no WhatsApp (16) 92003-1718.";
     else
-      msg="Não consegui falar com o servidor de pagamento agora. Confira sua internet e tente de novo — se continuar falhando, chame no WhatsApp (16) 92003-1718 que a gente resolve por lá.";
+      msg="Não consegui gerar o Pix agora. Confira sua internet e tente de novo — se continuar falhando, chame no WhatsApp (16) 92003-1718 que a gente resolve por lá.";
     showPixError(msg);
   });
 }
@@ -2955,7 +2954,7 @@ $("#pixCopyBtn").addEventListener("click",function(){
 });
 $("#pixVerifyBtn").addEventListener("click",function(){
   if(!currentUser||!currentUser.pendingPix){
-    showToast("Nenhum Pix aguardando nesta conta. Escolha um plano para gerar o QR Code.");
+    showToast("Nenhum Pix aguardando nesta conta. Escolha um plano para pagar no Pix.");
     return;
   }
   var pending=currentUser.pendingPix,btn=this;
@@ -2987,12 +2986,12 @@ var FAQ=[
  ["Preciso criar conta para usar?","Precisa. Criar é grátis, leva menos de um minuto (nome, e-mail e senha, sem cartão) e você ganha 2 testes grátis para usar nas ferramentas. Depois dos 2 testes, você cai automaticamente na escolha do plano."],
  ["Como funcionam os 2 testes grátis?","Cada geração usa 1 teste — melhorar um prompt, gerar uma imagem, montar um logotipo e assim por diante. Ao acabar o segundo teste, a página te leva para os planos; seu último resultado continua na ferramenta para você baixar."],
  ["Quais são os planos e preços?","Essential R$ 29,90/mês ou R$ 299/ano, Pro R$ 59,90/mês ou R$ 599/ano e Studio R$ 119,90/mês ou R$ 1.199/ano. No anual, você paga uma vez e usa o ano todo — sai por 2 meses grátis em relação ao mensal."],
- ["Como pago no Pix?","Com sua conta criada, toque em assinar no plano escolhido: o QR Code Pix aparece aqui na tela, com o código copia e cola. Você paga no app do seu banco e o plano libera sozinho nesta conta assim que o pagamento confirma. Se a geração do Pix falhar, chame no WhatsApp (16) 92003-1718."],
+ ["Como pago no Pix?","Com sua conta criada, toque em assinar no plano escolhido: o Pix aparece aqui na tela, com o código copia e cola. Você paga no app do seu banco e o plano libera sozinho nesta conta assim que o pagamento confirma. Se a geração do Pix falhar, chame no WhatsApp (16) 92003-1718."],
  ["O Pix renova sozinho todo mês?","Não. Pix mensal é pagamento avulso e não renova sozinho — não há débito automático nem cobrança surpresa. Para continuar no mês seguinte, é só pagar de novo; o mesmo vale para o anual ao vencer."],
- ["Preciso de chave de API ou cartão para gerar imagem?","Não. Você descreve a cena do seu jeito e a Luxora traduz e monta o prompt profissional em inglês, com o seu assunto em destaque — se você pediu um produto, não entra pessoa na foto. A imagem sai sem marca d'água; se não ficar como você pediu, dá para refazer grátis, e se a geração falhar nenhum teste é consumido."],
+ ["Preciso de cartão para gerar imagem?","Não. Você descreve a cena do seu jeito e a Luxora traduz e monta o prompt profissional em inglês, com o seu assunto em destaque — se você pediu um produto, não entra pessoa na foto. A imagem sai sem marca d'água; se não ficar como você pediu, dá para refazer grátis, e se a geração falhar nenhum teste é consumido."],
  ["Como funciona o melhorador de prompt de site?","Na aba \u201cPrompt de site p/ o Claude\u201d do melhorador, você cola o prompt que escreveu para criar um site — do seu jeito, mesmo incompleto — e a Luxora devolve o prompt de nível máximo, padrão de agência premiada: conceito criativo do seu ramo, direção de arte completa, tipografia com tamanhos fluidos, paleta com códigos e proporção de uso, seções na ordem, coreografia de animação cena a cena (abertura curta que o toque pula, hero com máscara, scroll como filme, parallax, cards 3D, galeria horizontal, números contando, finale), vídeo preso à rolagem se o seu pedido tiver vídeo, regras duras anti-genérico, responsivo testado no celular e checklist de entrega. Na tela você vê o nível do prompt, quantas seções e caracteres ele tem. É só tocar em \u201cCopiar prompt para o Claude\u201d, colar no Claude e ele cria o site. Usa 1 dos seus 2 testes grátis, igual às outras ferramentas."],
  ["E os vídeos, como funcionam?","Na Luxora você monta o prompt cinematográfico completo — cena, movimento de câmera, duração e formato, em português e em inglês. O botão copia o prompt e abre o Google Flow, onde o vídeo é gerado."],
- ["Onde ficam meus arquivos e minha conta?","O que você gera sai em arquivo seu — imagem, PNG, SVG, HTML ou texto, baixado na hora. Sua conta, seus testes e o plano liberado ficam neste aparelho e neste navegador: use sempre o mesmo para manter tudo. Se trocar de aparelho ou limpar os dados do navegador, chame no WhatsApp (16) 92003-1718 com o comprovante do Pix."],
+ ["Onde ficam meus arquivos e minha conta?","O que você gera sai em arquivo seu, baixado na hora. Dúvidas sobre sua conta ou plano? Chame no WhatsApp (16) 92003-1718."],
  ["Serve para o meu tipo de negócio?","Os modelos de referência cobrem gastronomia, loja, imóveis, hotelaria, moda e produto. Se o seu negócio vende com foto — e quase todo negócio vende — a foto, o post e a página saem daqui."]
 ];
 $("#faqList").innerHTML=FAQ.map(function(f){
@@ -3294,7 +3293,7 @@ el("vidExport").addEventListener("click",function(){
 });
 /* ---------- 03 · Criador de logotipos ---------- */
 el("studio-2").innerHTML=
- '<h4>Criar logotipo agora</h4><p class="studio-sub">Seis variações em vetor, desenhadas aqui no navegador. Toque numa para selecionar e baixe em SVG (gráfica) ou PNG (Instagram).</p>'+
+ '<h4>Criar logotipo agora</h4><p class="studio-sub">Seis variações prontas para baixar. Toque numa para selecionar e baixe em SVG (gráfica) ou PNG (Instagram).</p>'+
  '<div class="studio-grid"><div>'+
  '<div class="field"><label class="flabel" for="logoName">Nome do negócio</label>'+
  '<input id="logoName" type="text" maxlength="40" placeholder="Ex.: Café Archive"></div>'+
@@ -3609,7 +3608,7 @@ $$("[data-frame]").forEach(function(b){
 el("siteDownload").addEventListener("click",function(){
   if(!siteHtml)return;
   downloadText(siteHtml,"site-"+slugName(val("siteName"))+".html","text/html;charset=utf-8");
-  showToast("Página baixada em HTML — abre em qualquer navegador.");
+  showToast("Página baixada com sucesso.");
 });
 el("siteCopyPrompt").addEventListener("click",function(){
   if(!sitePrompt)return;
@@ -3618,7 +3617,7 @@ el("siteCopyPrompt").addEventListener("click",function(){
 
 /* ---------- 06 · Assistente de texto ---------- */
 el("studio-5").innerHTML=
- '<h4>Escrever texto agora</h4><p class="studio-sub">Três versões prontas para usar, no tom do seu negócio. Gerado aqui no navegador, sem espera.</p>'+
+ '<h4>Escrever texto agora</h4><p class="studio-sub">Três versões prontas para usar, no tom do seu negócio. Pronto na hora, sem espera.</p>'+
  '<div class="studio-grid"><div>'+
  '<div class="field"><label class="flabel" for="txtBusiness">Nome do negócio</label>'+
  '<input id="txtBusiness" type="text" maxlength="40" placeholder="Ex.: Café Archive"></div>'+
