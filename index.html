@@ -292,7 +292,10 @@ select option{background:#0a1638}
 .plan ul{list-style:none;margin:0 0 28px;padding:0;flex:1}
 .plan li{padding:9px 0;border-bottom:1px solid var(--line2);font-size:.96rem;color:#d5e3fb}
 .plan li:last-child{border-bottom:0}
-.plans-note{margin-top:20px;color:var(--muted);font-size:.94rem;max-width:56em}
+.plans-note{margin:22px auto 0;color:var(--muted);font-size:.92rem;max-width:44em;text-align:center;line-height:1.55}
+.plans-credits{margin-top:10px;font-size:.88rem;letter-spacing:.01em}
+.plans-credits span{display:inline-block;white-space:nowrap;margin:0 8px}
+.sec-head p{max-width:42em;line-height:1.55}
 .plans-note b{color:var(--ink)}
 .plans-note a{color:var(--cyan)}
 .faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:22px;align-items:start}
@@ -772,7 +775,7 @@ html,body{overflow-x:clip}
     <div class="sec-head">
       <span class="kicker">Ferramentas</span>
       <h2>O que dá para fazer <span class="grad">aqui dentro</span></h2>
-      <p>Oito ferramentas, cada uma com uma entrega concreta. Para abrir e usar, crie sua conta grátis — você ganha <b>2 testes grátis</b>: cada geração usa 1 teste e, ao acabar o segundo, você cai automaticamente na escolha do plano.</p>
+      <p>Oito ferramentas, uma entrega concreta em cada uma. Conta grátis com <b>2 testes grátis</b>.</p>
     </div>
     <div id="toolIndex"></div>
   </section>
@@ -782,7 +785,7 @@ html,body{overflow-x:clip}
     <div class="sec-head">
       <span class="kicker">Comece por aqui</span>
       <h2>Melhorador de <span class="grad">prompt</span></h2>
-      <p>É a primeira etapa de tudo na Luxora. No modo <b>imagem</b>, sua ideia vira uma descrição completa, com luz, câmera e formato. No modo <b>site</b>, você cola o prompt que escreveu para criar um site e recebe o prompt de nível máximo para o Claude — conceito criativo do seu ramo, direção de arte completa, tipografia, paleta, coreografia de animação cena a cena, cards 3D, vídeo preso à rolagem e checklist de entrega — pronto para colar no Claude e gerar o site. Para gerar, crie sua conta grátis: leva menos de um minuto e você ganha <b>2 testes grátis</b> — cada geração usa 1 teste.</p>
+      <p>Sua ideia em uma frase vira prompt profissional — para <b>imagem</b> ou para o <b>site no Claude</b>. Conta grátis com <b>2 testes grátis</b>.</p>
     </div>
     <div class="demo-grid">
       <div class="panel pad">
@@ -869,7 +872,7 @@ html,body{overflow-x:clip}
         </div>
         <button type="button" class="test-badge" id="testBadge" style="margin-left:10px">2 testes grátis com sua conta</button>
         <span class="lock-tag" style="margin-left:10px;vertical-align:middle"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Requer conta</span>
-        <p class="demo-hint" id="demoHint">O resultado sai em português, organizado por partes, e também em inglês — que é o idioma que os geradores de imagem entendem melhor. Copie e cole onde quiser. Cada geração usa 1 dos seus 2 testes grátis; depois do segundo teste, você cai automaticamente na escolha do plano.</p>
+        <p class="demo-hint" id="demoHint">Resultado em português e em inglês, pronto para copiar. Cada geração usa 1 teste.</p>
       </div>
       <div class="panel" aria-live="polite">
         <div class="output-head">
@@ -895,7 +898,7 @@ html,body{overflow-x:clip}
     <div class="sec-head">
       <span class="kicker">Galeria</span>
       <h2>Trabalhos <span class="grad">de referência</span></h2>
-      <p>Oito peças geradas no estúdio, cobrindo sete tipos de negócio. Toque numa imagem para ver maior e usar a mesma ideia como ponto de partida no melhorador de prompt.</p>
+      <p>Toque numa peça para ver maior e usar a ideia no melhorador.</p>
     </div>
     <div class="filters" id="filters" aria-label="Filtrar por tipo de negócio"></div>
     <div class="works" id="works"></div>
@@ -908,9 +911,9 @@ html,body{overflow-x:clip}
       <h2>Sem rodeio, <span class="grad">em três passos</span></h2>
     </div>
     <div class="steps">
-      <div class="panel step"><div class="n">1</div><h3>Crie sua conta grátis</h3><p>Nome, e-mail e senha — menos de um minuto, sem cartão. Você entra com <b>2 testes grátis</b> para usar nas ferramentas.</p></div>
-      <div class="panel step"><div class="n">2</div><h3>Descreva em português</h3><p>“Foto do meu lanche no balcão, à noite.” Só isso. O melhorador completa luz, câmera e composição por você. Cada geração usa 1 dos seus 2 testes grátis.</p></div>
-      <div class="panel step"><div class="n">3</div><h3>Baixe, use e escolha o plano</h3><p>Imagem gerada, logotipo em SVG, post em PNG 1080×1080, página de site em HTML — o arquivo é seu. Ao acabar o 2º teste, você cai automaticamente na escolha do plano, com pagamento no Pix.</p></div>
+      <div class="panel step"><div class="n">1</div><h3>Crie sua conta grátis</h3><p>Menos de um minuto, sem cartão. Você ganha <b>2 testes grátis</b>.</p></div>
+      <div class="panel step"><div class="n">2</div><h3>Descreva em português</h3><p>Uma frase basta. A Luxora completa o resto por você.</p></div>
+      <div class="panel step"><div class="n">3</div><h3>Baixe e use</h3><p>O arquivo é seu. Depois dos testes, escolha o plano e pague no Pix.</p></div>
     </div>
   </section>
 
@@ -919,19 +922,19 @@ html,body{overflow-x:clip}
     <div class="sec-head">
       <span class="kicker">Planos</span>
       <h2>Escolha seu <span class="grad">plano</span></h2>
-      <p>Você começa com <b>2 testes grátis</b> ao criar a conta — cada geração usa 1 teste. Depois do segundo teste, você cai aqui automaticamente para escolher o plano. O pagamento é no Pix, aqui na tela: o QR Code aparece ao assinar e o plano libera sozinho quando o pagamento confirma.</p>
+      <p><b>2 testes grátis</b> ao criar a conta. Depois, escolha seu plano e pague no Pix.</p>
     </div>
     <div class="plans-alert" id="plansAlert" role="alert">
       <b>Seus 2 testes grátis acabaram.</b>
-      <span>Escolha um plano abaixo para continuar gerando. Seu último resultado continua na ferramenta acima — você pode voltar para baixar. Toque em assinar: o QR Code Pix aparece aqui na tela e, quando o pagamento confirma, o plano libera sozinho.</span>
+      <span>Escolha um plano abaixo para continuar. Pagamento no Pix, aqui na tela.</span>
     </div>
     <div class="panel toggle" role="group" aria-label="Período de cobrança">
       <button type="button" id="billMonthly" class="on">Mensal</button>
       <button type="button" id="billYearly">Anual · 2 meses grátis</button>
     </div>
     <div class="plans" id="planGrid"></div>
-    <p class="plans-note"><b>Pagamento no Pix, aqui na tela:</b> crie sua conta grátis (o Pix usa o e-mail da conta), toque em assinar e o QR Code aparece aqui — escaneie no app do banco ou use o copia e cola. Quando o pagamento confirma, o plano libera sozinho nesta conta; a chave da API fica guardada no servidor, nunca no site. <b>Pix mensal é pagamento avulso e não renova sozinho</b> — não há débito automático: para continuar no mês seguinte, é só pagar de novo. Se a geração do Pix falhar, o WhatsApp <a href="https://wa.me/5516920031718?text=Oi!%20Tentei%20assinar%20um%20plano%20da%20Luxora%20e%20o%20Pix%20falhou.%20Pode%20me%20ajudar?" target="_blank" rel="noopener">(16) 92003-1718</a> é a reserva.</p>
-    <p class="plans-note">Precisa de mais fôlego num mês puxado? Pacotes avulsos de créditos: <b>50 por R$ 19,90</b>, <b>150 por R$ 49,90</b> e <b>400 por R$ 99,90</b>. Para fechar ou tirar dúvida, chame no <a href="https://wa.me/5516920031718?text=Oi!%20Quero%20saber%20mais%20sobre%20os%20planos%20da%20Luxora." target="_blank" rel="noopener">WhatsApp (16) 92003-1718</a>.</p>
+    <p class="plans-note">Pix avulso, sem renovação automática — o QR Code aparece ao assinar e o plano libera ao confirmar. Dúvida ou o Pix falhou? <a href="https://wa.me/5516920031718?text=Oi!%20Tentei%20assinar%20um%20plano%20da%20Luxora%20e%20o%20Pix%20falhou.%20Pode%20me%20ajudar?" target="_blank" rel="noopener">WhatsApp (16) 92003-1718</a>.</p>
+    <p class="plans-note plans-credits">Créditos avulsos: <span><b>50 · R$ 19,90</b></span><span><b>150 · R$ 49,90</b></span><span><b>400 · R$ 99,90</b></span></p>
   </section>
 
   <!-- ============ FAQ ============ -->
@@ -2490,8 +2493,8 @@ $("#siteExamples").addEventListener("click",function(ev){
   $("#siteIdea").value=SITE_EXAMPLES[+b.getAttribute("data-site-ex")];
   $("#improveSite").focus();
 });
-var HINT_IMG="O resultado sai em português, organizado por partes, e também em inglês — que é o idioma que os geradores de imagem entendem melhor. Copie e cole onde quiser. Cada geração usa 1 dos seus 2 testes grátis; depois do segundo teste, você cai automaticamente na escolha do plano.";
-var HINT_SITE="Cole o prompt do site do seu jeito, mesmo incompleto: a Luxora devolve o prompt de nível máximo para o Claude — conceito criativo do seu ramo, direção de arte completa, coreografia de animação cena a cena (abertura, hero, scroll como filme, cards 3D, galeria, finale), vídeo preso à rolagem se o seu pedido tiver vídeo, regras anti-genérico e checklist de entrega. Toque em “Copiar prompt para o Claude”, cole no Claude e ele cria o site. Cada geração usa 1 dos seus 2 testes grátis.";
+var HINT_IMG="Resultado em português e em inglês, pronto para copiar. Cada geração usa 1 teste.";
+var HINT_SITE="Cole seu prompt do seu jeito e receba o prompt de nível máximo para o Claude. Cada geração usa 1 teste.";
 function fmtNum(n){return n.toLocaleString("pt-BR")}
 function renderSiteOutput(){
   if(!lastSite||!lastSiteMeta)return;
@@ -2662,13 +2665,9 @@ function renderPlans(){
     var price=yearly?p.priceYearly:p.priceMonthly;
     var isCurrent=!!active&&active.id===p.id;
     var per=yearly
-      ?"uma vez por ano no Pix · equivale a R$ "+money(p.priceYearly/12)+"/mês · 2 meses grátis"
-      :"pagamento avulso no Pix, sem débito automático";
-    var note=isCurrent
-      ?"Seu plano está <b>ativo até "+fmtDate(active.expiresAt)+"</b>. O Pix é pagamento avulso e <b>não renova sozinho</b>: ao vencer, pague de novo se quiser continuar."
-      :yearly
-      ?"Pix anual é <b>pagamento avulso</b> de 12 meses e <b>não renova sozinho</b> ao vencer."
-      :"Pix mensal é <b>pagamento avulso</b> e <b>não renova sozinho</b>: no mês seguinte, você paga de novo se quiser continuar.";
+      ?"no Pix · equivale a R$ "+money(p.priceYearly/12)+"/mês · 2 meses grátis"
+      :"no Pix";
+    var note=isCurrent?"Plano <b>ativo até "+fmtDate(active.expiresAt)+"</b>.":"";
     var btn=isCurrent
       ?'<button type="button" class="btn" disabled>Plano atual ativo ✓</button>'
       :'<button type="button" class="btn'+(p.featured?" primary":"")+'" data-plan="'+p.id+'">'
@@ -2677,7 +2676,7 @@ function renderPlans(){
     '<p class="who">'+p.who+'</p><div class="price">R$ '+money(price)+"<small>"+(yearly?"/ano":"/mês")+"</small></div>"+
     '<p class="per">'+per+"</p><ul>"+
     p.items.map(function(i){return "<li>"+i+"</li>"}).join("")+"</ul>"+btn+
-    '<p class="pix-note">'+note+"</p></div>";
+    (note?'<p class="pix-note">'+note+"</p>":"")+"</div>";
   }).join("");
 }
 renderPlans();
